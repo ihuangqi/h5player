@@ -376,6 +376,7 @@ const h5Player = {
     /* 在播放或暂停时，也尝试注册UI界面，这样即使popup被意外删除，也还是能正常再次创建回来 */
     needInitEvent && player.addEventListener('play', function () {
       t.UI && t.UI.popup && t.UI.popup(player, t)
+      t.tips(i18n.t('tipsMsg.playspeed') + player.playbackRate);
     })
     needInitEvent && player.addEventListener('pause', function () {
       t.UI && t.UI.popup && t.UI.popup(player, t)
