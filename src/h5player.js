@@ -832,7 +832,7 @@ class FullScreen {
     getPlaybackRate: function () {
       const t = this
       const playbackRate = window.localStorage.getItem('_h5_player_playback_rate_') || t.playbackRate
-      return Number(Number(playbackRate).toFixed(1))
+      return Number(Number(playbackRate).toFixed(2))
     },
     /* 设置播放速度 */
     setPlaybackRate: function (num, notips) {

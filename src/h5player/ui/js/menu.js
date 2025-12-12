@@ -60,6 +60,12 @@ export const menuConfig = [
         args: 1.5
       },
       {
+        title: '1.75x',
+        desc: '1.75x',
+        action: 'setPlaybackRate',
+        args: 1.75
+      },
+      {
         title: '2.0x',
         desc: '2.0x',
         action: 'setPlaybackRate',
@@ -631,7 +637,7 @@ export function convertMenuConfigToTemplate (menuConfig) {
           `
         }
       }).join('')
-    } 
+    }
   </div>
   `
 }
